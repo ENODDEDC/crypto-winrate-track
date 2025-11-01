@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradeLog by ENODD</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="widget">
+    <div class="titlebar">
+      <span class="title">TradeLog by ENODD</span>
+      <div class="controls">
+        <button class="btn-pin" id="showMoreBtn" title="Show calendar view">📅</button>
+        <button class="btn-pin" id="autoLaunchBtn" title="Auto-start on Windows startup">🚀</button>
+        <button class="btn-pin" id="pinBtn" title="Toggle always on top">📌</button>
+        <button class="btn-minimize" id="minimizeBtn">−</button>
+        <button class="btn-close" id="closeBtn">×</button>
+      </div>
+    </div>
+
+    <div class="main-panel" id="mainPanel">
+      <div class="stats">
+        <div class="stat-card main">
+          <div class="stat-label">Win Rate</div>
+          <div class="stat-value" id="winRate">0%</div>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat-card">
+            <div class="stat-label">Wins</div>
+            <div class="stat-value small green" id="wins">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Losses</div>
+            <div class="stat-value small red" id="losses">0</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-label">Total Trades</div>
+          <div class="stat-value small" id="total">0</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-win" id="winBtn">✓ Win</button>
+        <button class="btn btn-loss" id="lossBtn">✗ Loss</button>
+      </div>
+
+      <button class="btn-clear" id="clearBtn">Clear History</button>
+    </div>
+
+    <div class="calendar-panel" id="calendarPanel">
+      <div class="calendar-header">
+        <button class="calendar-nav" id="prevMonth">‹</button>
+        <span class="calendar-title" id="calendarTitle">November 2024</span>
+        <button class="calendar-nav" id="nextMonth">›</button>
+      </div>
+      <div class="calendar-grid" id="calendarGrid"></div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+
+</html>

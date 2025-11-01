@@ -1,0 +1,41 @@
+{
+    "name": "trading-winrate-widget",
+    "version": "1.0.0",
+    "description": "Desktop widget to track trading win rate",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dev": "electron . --dev",
+        "build": "electron-builder"
+    },
+    "keywords": [
+        "electron",
+        "trading",
+        "widget"
+    ],
+    "author": "",
+    "license": "MIT",
+    "build": {
+        "appId": "com.enodd.tradelog",
+        "productName": "TradeLog",
+        "win": {
+            "target": [
+                "nsis"
+            ],
+            "icon": "build/icon.ico"
+        },
+        "nsis": {
+            "oneClick": false,
+            "allowToChangeInstallationDirectory": true
+        },
+        "files": [
+            "**/*",
+            "!node_modules/**/*",
+            "node_modules/electron/**/*"
+        ]
+    },
+    "devDependencies": {
+        "electron": "^27.0.0",
+        "electron-builder": "^24.0.0"
+    }
+}
